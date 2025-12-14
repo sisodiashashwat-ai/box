@@ -1,0 +1,14 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    background-color: antiquewhite;
+}
+#box{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(137, 23, 55);
+    cursor: pointer;
+    position: absolute;
+    border: solid black;
+    border-width: 5px;
+}
